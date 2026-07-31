@@ -1,76 +1,111 @@
-<img src= "https://i.pinimg.com/originals/44/94/40/4494406b0e685995eaeb744e1ff0919c.gif"  width=100%> <br> <br>
-  
-   <h1 align="center"> <em> Sarah Eliziário </em>  </h1> <br>
-  
-   ##  About Me
-<ul>
-  <li><em>📍 I am from São Paulo, SP</em></li>
-  <li><em>🎓 Student of Software Engineering.</em></li>
-  <li><em>🎯 Goal: To work as a software developer</em></li>
-  <li><em>🗽 Seeking to improve my technical skills</em></li>
-</ul>
+<p align="center">
+  <img src="https://media1.tenor.com/m/Sss_zh936J8AAAAC/black-white.gif" width="100%" alt="Banner" />
+</p>
 
-     
-   </ul>
-
-  
-  
-  ##  Certifications
-<ul>
-  <li> <em>General Data Protection Law (LGPD).</em> </li>
-  <li> <em>Fundamentals of Graphic Design.</em> </li>
-  <li> <em>Introduction to Scratch: Programming Language. </em> </li>
-  <li> <em>Microsoft PowerPoint 2016 – Basic. </em> </li>
-  <li> <em>Intermediate English CEFR Level B1. </em> </li>
-</ul>
-
-
-## Statistics
+<br>
+<br>
+<h2 align="center"> About Me</h2>
 
 <div align="center">
-  <!-- Primeiro gráfico (maior) -->
-  <img height="220em" src="https://github-readme-sooty.vercel.app/api?username=SarahEliziario&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&hide_title=true&show_icons=true&theme=dark&hide_border=true&bg_color=000000&icon_color=ffffff&title_color=ffffff&text_color=ffffff&count_private=true" />
 
-  <!-- Segundo gráfico (menor) -->
-  <img height="150em" src="https://github-readme-sooty.vercel.app/api/top-langs/?username=SarahEliziario&layout=compact&hide_title=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff&langs_count=12&include_private=true" />
+<table>
+<tr>
+<td width="700">
+
+<h3>💜 Hello, I'm Sarah!</h3>
+
+<p>
+🎓 <b>Software Engineering Student</b><br><br>
+
+🐍 Focused on <b>Python Back-end Development</b><br><br>
+
+🌱 Currently learning Python and Git/GitHub.<br><br>
+
+🌍 English Level: <b>B2</b><br><br>
+
+✨Passionate about technology and always looking to improve my skills through practical projects.<br><br>
+
+✒️ My goal is to become a Back-end Developer and build efficient, scalable and secure applications.
+</p>
+
+</td>
+</tr>
+</table>
+
 </div>
 
-   
+<h2> Tech Stack</h2>
 
-
-
-
-
-
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="50" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=vscode" height="50" alt="VS Code"/>
+  <img src="https://skillicons.dev/icons?i=pycharm" height="50" alt="PyCharm"/>
+ 
 </p>
 
 
-<p align="center">
-  
- 
-<h3> Languages: </h3>
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)](https://developer.mozilla.org/docs/Web/CSS)
 
 
 
 
 
 
+<h2> Profile Statistics </h2>
+
+<div align="center">
+
+<img 
+src="https://github-readme-stats-eight-theta.vercel.app/api?username=saraheliziario&amp;show_icons=true&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=A855F7&amp;icon_color=C084FC&amp;text_color=FFFFFF&amp;border_color=7C3AED"
+/>
+
+</div>
+<h2>Commit Streak</h2>
+
+<div align="center">
+
+<img 
+  src="https://streak-stats.demolab.com?user=saraheliziario&amp;theme=dark&amp;background=0D1117&amp;border=7C3AED&amp;ring=A855F7&amp;fire=C084FC&amp;currStreakLabel=A855F7"
+/>
+
+</div>
 
 
-<h3> My socials: </h3> 
+<h2>Contribution Graph</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarahEliziariobrito)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarah1202brito@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1359651117662998762)
+<div align="center">
+
+<img 
+  src="https://github-readme-activity-graph.vercel.app/graph?username=saraheliziario&amp;bg_color=0D1117&amp;color=A855F7&amp;line=7C3AED&amp;point=C084FC&amp;area=true&amp;hide_border=true"
+/>
+
+</div>
+<h2> Connect With Me</h2>
+<p align="left">
+  <a href="https://www.linkedin.com/in/SEU-LINK/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="mailto:SEUEMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 
 
-  
+
+
+
+
+
+
+
+
+
+
+
+
     
   
 
