@@ -69,7 +69,7 @@
 
 <h2>
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGs4MHlkdndlODEyMG5tb3N5ODExc25wcnpjdTNrYXQ3MWpoc255ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3hLW6IdSX4CMW8RrBn/giphy.gif" width="40" align="middle">
-  Stack  </h2>
+  Ferramentas  </h2>
   
 <img src="https://skillicons.dev/icons?i=python" height="50">
 <img src="https://skillicons.dev/icons?i=git" height="45">
