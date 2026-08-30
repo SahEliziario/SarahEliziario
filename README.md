@@ -1,4 +1,9 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=eeeeee&section=header" width="100%" />
+</div>
+
+
+<div align="center">
 
 <img src= "https://i.pinimg.com/originals/d2/b6/88/d2b688357b0c20cebde3745a3043108d.gif" width="300"> 
 
@@ -9,18 +14,14 @@
 
 <div align="center">
 
-
-
 <p>
+  <strong> Python • APIs • SQL • Git </strong>
   
-  <strong>Python • APIs • SQL • Git</strong>
 </p>
 
 </div>
-
-<h2>
   
-</h2>
+### SOBRE MIM
 
 Estudante de **Engenharia de Software**, estudando **Python** e desenvolvendo minhas habilidades em programação e tecnologia.
 
@@ -31,8 +32,6 @@ Estudante de **Engenharia de Software**, estudando **Python** e desenvolvendo mi
 **Lógica de Programação** | Curso em Vídeo — Gustavo Guanabara  
 **Pensamento Computacional** | Fundação Bradesco  
 **Inglês — Level B1** | Education First
-
-
 
 
 
@@ -82,10 +81,10 @@ Estudante de **Engenharia de Software**, estudando **Python** e desenvolvendo mi
 
 
 
-
-
-
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=eeeeee&section=footer" width="100%" />
+ 
+</div>
 
 
 
