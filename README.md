@@ -13,10 +13,9 @@
 
 <div align="center">
 
-<p>
-  <strong> Python • APIs • SQL • Git </strong>
-  
-</p>
+
+  <strong> ENGENHEIRA DE SOFTWARE EM FORMAÇÃO </strong>
+
 
 </div>
 
