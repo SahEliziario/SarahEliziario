@@ -44,7 +44,7 @@
 **Linguagem de Programação Python — Básico** | Santander Academy  
 **Lógica de Programação** | Curso em Vídeo — Gustavo Guanabara  
 **Pensamento Computacional** | Fundação Bradesco  
-**Inglês — Level B1** | Education First
+**Python Development** | FIAP Nano Couses
 
 </div>
 
