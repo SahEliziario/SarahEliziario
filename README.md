@@ -41,7 +41,7 @@
 
 
 **Fundamentos de TI: Hardware e Software** | Fundação Bradesco  
-**Linguagem de Programação Python — Básico** | Santander Academy  
+**Linguagem de Programação Python ** | Santander Academy  
 **Lógica de Programação** | Curso em Vídeo — Gustavo Guanabara  
 **Pensamento Computacional** | Fundação Bradesco  
 **Python Development** | FIAP Nano Couses
