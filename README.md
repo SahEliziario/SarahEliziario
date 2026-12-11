@@ -53,9 +53,12 @@
                
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=saraheliziario&layout=compact&hide_border=true&bg_color=1a1a1a&title_color=ffffff&text_color=b0b0b0&langs_count=6" />
-&nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=saraheliziario&show_icons=true&hide_border=true&bg_color=1a1a1a&title_color=ffffff&text_color=b0b0b0&icon_color=888888" />
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=saheliziario&layout=compact&hide_border=true&bg_color=1a1a1a&title_color=ffffff&text_color=b0b0b0&langs_count=6" />
+
+  &nbsp;&nbsp;
+
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=saheliziario&show_icons=true&hide_border=true&bg_color=1a1a1a&title_color=ffffff&text_color=b0b0b0&icon_color=888888" />
+
 
 </div>
 
@@ -72,6 +75,9 @@
   Ferramentas  </h2>
   
 <img src="https://skillicons.dev/icons?i=python" height="50">
+<img src="https://skillicons.dev/icons?i=javascript" height="45">
+<img src="https://skillicons.dev/icons?i=html" height="45">
+<img src="https://skillicons.dev/icons?i=css" height="45">
 <img src="https://skillicons.dev/icons?i=git" height="45">
 <img src="https://skillicons.dev/icons?i=mysql" height="45">
 
