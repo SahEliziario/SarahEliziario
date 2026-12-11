@@ -14,7 +14,7 @@
 <div align="center">
 
 
-  <strong> ENGENHEIRA DE SOFTWARE EM FORMAÇÃO </strong>
+  <strong> ENGENHEIRA DE SOFTWARE  </strong>
 
 
 </div>
